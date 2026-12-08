@@ -1,5 +1,7 @@
-# Teo Calvo
+# ECO-SYS Analytics Query Workbench
 
-![ Teo Calvo ](https://github.com/TeoCalvo.png?size=200)
+**Domain:** Analytics and data systems
 
-GitHub profile: https://github.com/TeoCalvo
+**Project concept:** Support data quality, streaming analytics, metrics, and transparent decision dashboards.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
