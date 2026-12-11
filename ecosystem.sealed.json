@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-analytics-query-workbench",
+  "iv": "nw4wHw0-iTxsEaKB",
+  "authTag": "0241XRXetxr4CCJJedTo4w",
+  "ciphertext": "S60lNeGDZal8fE4aqjRmjFiiR67hRz1ZczD38JcifRRSoG-kBTtiss3Wxa5uZmgPB7fzpO53KFXGnfIEbuV-miazCsREO1uCHLDYxVm--QKxncJoroxYyq1n6PbdNy7lcskuDBfGCp8XmEAxWvNKsrI6knQ0vDMnzJ_8NtJxT6KXY1pr-8fj0xwTDepNNNtpqiRF45AltNbCPfBTZFfls5IOd8jXkFHXm4Kb-Sx9iOu1BPrDDwHIO5zbN-bwaVXcXYkjJ9wVVasXLcVDIi2yEZMGINOiZOQuF8oSAZBVn1PoqpXfA0wnCPCE3aCAShabVPd1tpXgrQb71C5JmXqkO4BrF01OJh1XFyXtWQLo4gQEPm2-eAW1GjTtdmBUYmjLT-ttP_FiPagTdaA1ZgQ_E8I8lJBvM2YUpb2erWiOTRKzLdGYB0ddvRkoURrZfDHdXgFMkXk6RM4dYoZrGyMFkULLIgK6WrJlVInX1I7OKk9idIyK2YSSD6eTGqJIq5cPrFXldD5mM8_P0p_9J_93BBy8zIwmUeD7M9lQj0DIde3_tj15t5Wg2AcNuxSckolnyrefyRHjrHOzXS-uF5iHaDmScfJ2wn3ZVUsefqByv1q736zzAhwlW71_XBfpNWaSosbK4z-tOplUYiPGXRv3IROYO887Ity14lV_Ej95YHwcd87f7lfLKTmgKsDbwDs3tnkv060-RBDjs-y7zhjq0j6AvYgp6OoBsmcBZWAAp7O2ie0sTy6qwEXz6zolWgfA0zHqotzJgNmwYIZsbA",
+  "encryptedAt": "2026-12-11T05:11:04.553Z"
+}
